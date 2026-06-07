@@ -1,0 +1,13 @@
+{
+  "name": "saarthi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static Saarthi Consultants website",
+  "scripts": {
+    "dev": "live-server --host=127.0.0.1 --port=5173 --entry-file=index.html --no-browser .",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
