@@ -5,7 +5,10 @@
   "description": "Static Saarthi Consultants website",
   "scripts": {
     "dev": "live-server --host=127.0.0.1 --port=5173 --entry-file=index.html --no-browser .",
-    "start": "npm run dev"
+    "start": "npm run dev",
+    "build": "rm -rf dist && mkdir -p dist && cp -R *.html css js assets uploads dist/",
+    "deploy:worker": "npm run build && npx wrangler deploy",
+    "deploy:pages": "npm run build && npx wrangler pages deploy dist --project-name saarthi"
   },
   "devDependencies": {
     "live-server": "^1.2.2"
